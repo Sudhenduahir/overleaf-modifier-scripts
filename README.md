@@ -10,6 +10,7 @@ These are small [Tampermonkey](https://www.tampermonkey.net/) userscripts that m
 | **LaTeX Navigation** | <kbd>Option</kbd> + click (<kbd>Alt</kbd> on Windows/Linux) a reference in the editor to jump to what it points at, with a **Back** button to return | [Install](https://raw.githubusercontent.com/Sudhenduahir/overleaf-modifier-scripts/main/overleaf-latex-navigation.user.js) |
 | **PDF Back Button** | After clicking a reference or citation inside the PDF preview, a **Back** button returns you to where you were | [Install](https://raw.githubusercontent.com/Sudhenduahir/overleaf-modifier-scripts/main/overleaf-pdf-back.user.js) |
 | **PDF Reading Themes** | Dark grey and sepia themes for the PDF preview, chosen from a small selector next to the *Back to PDF* / *Download PDF* button | [Install](https://raw.githubusercontent.com/Sudhenduahir/overleaf-modifier-scripts/main/overleaf-pdf-reading-themes.user.js) |
+| **Editor Font Customizer** | Use your own font in the Overleaf editor and its autocomplete popup | [Install](https://raw.githubusercontent.com/Sudhenduahir/overleaf-modifier-scripts/main/overleaf-editor-font-customizer.user.js) |
 
 With Tampermonkey installed, clicking an *Install* link opens its install page. Installed this way, scripts update themselves when this repo changes.
 
@@ -41,6 +42,10 @@ Clicking a citation or reference in the PDF preview jumps you through the docume
 ### PDF Reading Themes
 
 Choose *Default*, *Dark Grey* or *Sepia* from the selector. Your choice is remembered. If neither the *Back to PDF* nor the *Download PDF* button is on screen, the selector floats in the corner.
+
+### Editor Font Customizer
+
+Sets the font of the editor text and the autocomplete popup. It uses *CommitMono Nerd Font* by default. Open the script and change the `FONT` line near the top to any font installed on your computer, for example `'"JetBrains Mono"'`. The font has to be installed on your system, since the script only tells the browser which one to use.
 
 ## Install a script manually
 
